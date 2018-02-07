@@ -1,5 +1,6 @@
-Welcome to the BukkitUtils wiki!
-ItemStackUtils#ItemStackBuidler
+Welcome to the BukkitUtils wiki!  
+
+### ItemStackUtils#ItemStackBuidler
 ```kotlin
 val item = ItemStackBuilder(Material.DIAMOND_SWORD)
                 .durability(100)
